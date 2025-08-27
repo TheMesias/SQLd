@@ -1,3 +1,4 @@
+-------------PRUEBA DE CARGA
 ----Filtrar IBANS por IFI
 SELECT Id, IBAN, Name, DocumentType, DocumentNumber, AccountType, AccountNumber, Status, CreationDate
 FROM dbapiadmintest.Panapay.Client
